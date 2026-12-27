@@ -1,0 +1,31 @@
+id,name,category,brand,description,price,rating,image_url
+1,Wireless Mouse,Electronics,Logitech,Wireless mouse for laptop and desktop,24.99,4.4
+2,Bluetooth Headphones,Electronics,Sony,Wireless headphones with clear sound,79.99,4.6
+3,USB-C Charger,Electronics,Anker,Fast charging adapter for phones and tablets,29.99,4.5
+4,Laptop Stand,Electronics,Portronics,Adjustable stand for laptop desk setup,34.50,4.3
+5,Mechanical Keyboard,Electronics,Keychron,Mechanical keyboard for typing and gaming,89.00,4.7
+6,Running Shoes,Footwear,Nike,Lightweight running shoes with cushioned sole,84.99,4.5
+7,Walking Sneakers,Footwear,Adidas,Comfortable everyday walking sneakers,69.99,4.2
+8,Yoga Mat,Fitness,Decathlon,Non slip mat for yoga and stretching,22.00,4.4
+9,Water Bottle,Sports,Nalgene,Reusable bottle for gym and outdoor use,18.50,4.6
+10,Smart Watch,Electronics,Samsung,Fitness tracking watch with notifications,149.99,4.3
+11,Wireless Earbuds,Electronics,Boat,Compact wireless earbuds for music and calls,39.99,4.2
+12,Noise Cancelling Headphones,Electronics,Bose,Over ear headphones with wireless audio and noise cancellation,199.99,4.8
+13,Gaming Mouse,Electronics,Logitech,Wireless gaming mouse with adjustable buttons,49.99,4.5
+14,USB-C Hub,Electronics,Anker,USB-C adapter hub for laptop and computer accessories,45.00,4.4
+15,Portable Bluetooth Speaker,Electronics,JBL,Wireless Bluetooth speaker for music and outdoor use,59.99,4.6
+16,Running Sneakers,Footwear,Adidas,Lightweight running shoes with cushioned sole,74.99,4.5
+17,Trail Running Shoes,Footwear,Nike,Durable running shoes for outdoor trails,94.99,4.6
+18,Walking Shoes,Footwear,Skechers,Comfortable walking sneakers for everyday use,64.99,4.3
+19,Training Shoes,Footwear,Puma,Supportive athletic shoes for gym and training,69.99,4.4
+20,Travel Backpack,Bags,Wildcraft,Backpack with laptop compartment for travel,55.00,4.4
+21,Laptop Backpack,Bags,American Tourister,Water resistant backpack with padded laptop sleeve,62.00,4.5
+22,Daypack,Bags,Decathlon,Lightweight outdoor backpack for daily trips,35.00,4.2
+23,Yoga Blocks,Fitness,Decathlon,Foam support blocks for yoga and stretching,16.00,4.5
+24,Resistance Bands,Fitness,Decathlon,Exercise resistance bands for strength workouts,14.99,4.5
+25,Dumbbell Set,Fitness,Fitkit,Adjustable weights for home strength training,49.99,4.4
+26,Exercise Mat,Fitness,Amazon Basics,Non slip workout mat for floor exercises,25.00,4.3
+27,Insulated Water Bottle,Sports,Milton,Reusable insulated bottle for gym and outdoor sports,21.00,4.6
+28,Sports Water Bottle,Sports,Decathlon,Lightweight squeeze bottle for running and workouts,12.00,4.2
+29,LED Desk Lamp,Home,Ikea,Adjustable LED lamp for reading and desk work,31.00,4.3
+30,Phone Case,Accessories,Spigen,Protective slim case for smartphone,16.99,4.3
